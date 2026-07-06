@@ -1,0 +1,12 @@
+# Obsidian のワークスペース / キャッシュ（機械依存・同期不要）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 環境依存（実パスを含むため同期しない。.env.example を配布する）
+.env
